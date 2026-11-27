@@ -1,0 +1,37 @@
+{
+  "name": "panwen-research-desk",
+  "version": "1.0.0",
+  "description": "盘问 · A 股研究台 —— 本地取数、模型只负责判断的 A 股/港股/ETF 研究工作台",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/inject-check.mjs",
+    "test:targets": "node test/targets.mjs",
+    "test:watchlist": "node test/watchlist-check.mjs",
+    "mock": "node test/mock-llm.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "stock",
+    "a-share",
+    "etf",
+    "llm",
+    "research",
+    "agent",
+    "eastmoney"
+  ],
+  "author": "Zihao Feng (子豪) <fzh000543@users.noreply.github.com> (https://github.com/fzh000543)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fzh000543/panwen-research-desk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fzh000543/panwen-research-desk/issues"
+  },
+  "homepage": "https://github.com/fzh000543/panwen-research-desk#readme",
+  "private": false
+}

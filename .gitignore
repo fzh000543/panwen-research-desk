@@ -1,0 +1,20 @@
+# 依赖（本项目零依赖，这个文件夹理论上不会出现）
+node_modules/
+
+# 运行时缓存：标的名称索引，6 小时 TTL，启动会自动重建
+cache/
+
+# 日志与临时文件
+*.log
+*.err
+加载错误.txt
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# 本地个人配置（如果你 fork 后想塞自己的东西）
+.env
+.env.*
+.vscode/
+.idea/

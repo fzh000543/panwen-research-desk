@@ -1,0 +1,22 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  syntax:
+    name: 语法与模块自检（不联网）
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: 检查语法
+        run: |
+          node --check agent.mjs
+          node --check server.mjs
+          node --check test/e2e.mjs
+      - name: 检查模块可导入（agent 不依赖第三方包）
+        run: node -e "import('./agent.mjs').then(m => console.log('agent exports:', Object.keys(m).join(', ')))"
